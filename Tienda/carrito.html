@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura & Void | Tu Carrito</title>
+    <link rel="stylesheet" href="estilos-carrito.css">
+</head>
+<body>
+
+    <header class="encabezado-simple">
+        <a href="tienda.html" class="enlace-volver">← Volver a la tienda</a>
+        <h1>Tu Carrito</h1>
+        <div class="espacio-vacio"></div>
+    </header>
+
+    <main class="contenedor-carrito">
+        <section class="lista-productos">
+            <article class="item-carrito">
+                <div class="foto-producto"></div>
+                <div class="detalles-item">
+                    <h4>Cascos Inalámbricos</h4>
+                    <p>Color: Negro Medianoche</p>
+                </div>
+                <div class="control-cantidad">
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+                </div>
+                <div class="precio-item">299.00€</div>
+                <button class="boton-eliminar">×</button>
+            </article>
+
+            <article class="item-carrito">
+                <div class="foto-producto"></div>
+                <div class="detalles-item">
+                    <h4>Silla Ergonómica</h4>
+                    <p>Talla: Única</p>
+                </div>
+                <div class="control-cantidad">
+                    <button>-</button>
+                    <span>1</span>
+                    <button>+</button>
+                </div>
+                <div class="precio-item">450.00€</div>
+                <button class="boton-eliminar">×</button>
+            </article>
+        </section>
+
+        <aside class="resumen-compra">
+            <h3>Resumen</h3>
+            <div class="fila-resumen">
+                <span>Subtotal</span>
+                <span>749.00€</span>
+            </div>
+            <div class="fila-resumen">
+                <span>Envío</span>
+                <span>Gratis</span>
+            </div>
+            <hr>
+            <div class="fila-resumen total">
+                <span>Total</span>
+                <span>749.00€</span>
+            </div>
+            <button class="boton-finalizar">Finalizar Pedido</button>
+        </aside>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>

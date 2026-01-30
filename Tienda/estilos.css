@@ -1,0 +1,136 @@
+:root {
+    --fondo: #0d0b14;
+    --fondo-tarjeta: #1a1723;
+    --acento: #7b2cff;
+    --texto-principal: #ffffff;
+    --texto-secundario: #a1a1a1;
+}
+body {
+    background-color: var(--fondo);
+    color: var(--texto-principal);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2rem 5%;
+}
+.navegacion a {
+    color: var(--texto-principal);
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 0.9rem;
+}
+.boton-acceso {
+    background: var(--acento);
+    border: none;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.portada {
+    display: flex;
+    align-items: center;
+    padding: 5rem 5%;
+    min-height: 70vh;
+}
+.contenido-portada {
+    flex: 1;
+}
+.etiqueta {
+    color: var(--acento);
+    font-size: 0.7rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.contenido-portada h1 {
+    font-size: 4rem;
+    margin: 1rem 0;
+    line-height: 1.1;
+}
+.contenido-portada p {
+    color: var(--texto-secundario);
+    max-width: 450px;
+    margin-bottom: 2rem;
+}
+.botones-grupo {
+    display: flex;
+    gap: 15px;
+}
+.boton-primario {
+    background: var(--acento);
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+.boton-secundario {
+    border: 1px solid var(--texto-secundario);
+    color: white;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+.imagen-destacada {
+    flex: 1;
+    height: 400px;
+    background: linear-gradient(45deg, #1a1a1a, #2d2d2d);
+    border-radius: 15px;
+    position: relative;
+    box-shadow: 0 0 50px rgba(123, 44, 255, 0.1);
+    overflow: hidden;
+}.imagen-destacada img {
+    height: 500px;
+    width: 900px;
+    object-fit: cover;
+}
+.tarjeta-flotante {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    padding: 15px;
+    border-radius: 10px;
+}
+.filosofia {
+    display: flex;
+    padding: 5rem 5%;
+    border-top: 1px solid #222;
+}
+.texto-filosofia {
+    flex: 1;
+}
+.caracteristicas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 5rem 5%;
+}
+.tarjeta-info {
+    background: var(--fondo-tarjeta);
+    padding: 30px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+.tarjeta-info:hover {
+    transform: translateY(-10px);
+}
+.icono {
+    color: var(--acento);
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+.pie-pagina {
+    padding: 3rem 5%;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #222;
+    font-size: 0.8rem;
+    color: var(--texto-secundario);
+}

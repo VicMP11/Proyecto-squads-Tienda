@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura & Void | Tienda de Stock</title>
+    <link rel="stylesheet" href="estilos-tienda.css">
+</head>
+<body>
+
+    <header class="barra-superior">
+        <div class="logo-tienda">📦 Stock Gallery</div>
+        <div class="buscador-contenedor">
+            <input type="text" placeholder="Buscar productos..." class="caja-busqueda">
+        </div>
+        <div class="iconos-tienda">
+            <a href="carrito.html" class="icono-carrito">🛒</a>
+            <div class="usuario-avatar"></div>
+        </div>
+    </header>
+
+    <div class="contenedor-principal">
+        <aside class="panel-lateral">
+            <a href="index.html" class="boton-volver">← Volver al Inicio</a>
+            <h3>CATEGORÍAS</h3>
+            <nav class="menu-categorias">
+                <button class="cat-item activo">Todos los productos</button>
+                <button class="cat-item">Electrónica</button>
+                <button class="cat-item">Moda</button>
+            </nav>
+        </aside>
+
+        <main class="galeria-stock">
+            <header class="cabecera-galeria">
+                <div class="titulos">
+                    <h2>Catálogo Digital</h2>
+                    <p>Productos generados dinámicamente desde JSON.</p>
+                </div>
+            </header>
+
+            <div class="rejilla-productos" id="contenedor-productos"></div>
+        </main>
+    </div>
+
+    <script type="module" src="tienda-json.js"></script>
+</body>
+</html>

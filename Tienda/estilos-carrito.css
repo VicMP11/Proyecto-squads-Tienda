@@ -1,0 +1,116 @@
+:root {
+    --fondo: #0d0b14;
+    --fondo-tarjeta: #1a1723;
+    --acento: #7b2cff;
+    --texto: #ffffff;
+    --texto-tenue: #a1a1a1;
+}
+
+body {
+    background-color: var(--fondo);
+    color: var(--texto);
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.encabezado-simple {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.enlace-volver {
+    color: var(--texto-tenue);
+    text-decoration: none;
+}
+
+.contenedor-carrito {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Lista de productos */
+.item-carrito {
+    display: flex;
+    align-items: center;
+    background: var(--fondo-tarjeta);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    gap: 20px;
+}
+
+.foto-producto {
+    width: 80px;
+    height: 80px;
+    background: #333;
+    border-radius: 8px;
+}
+
+.detalles-item { flex: 2; }
+.detalles-item p { color: var(--texto-tenue); font-size: 0.9rem; }
+
+.control-cantidad {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #252131;
+    padding: 5px 15px;
+    border-radius: 20px;
+}
+
+.control-cantidad button {
+    background: none;
+    border: none;
+    color: white;
+    cursor: pointer;
+}
+
+.precio-item { font-weight: bold; min-width: 80px; text-align: right; }
+
+.boton-eliminar {
+    background: none;
+    border: none;
+    color: #ff4d4d;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+.resumen-compra {
+    background: var(--fondo-tarjeta);
+    padding: 30px;
+    border-radius: 12px;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+}
+.fila-resumen {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    color: var(--texto-tenue);
+}
+.total {
+    color: var(--texto);
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.boton-finalizar {
+    background: var(--acento);
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+.boton-finalizar:hover {
+    background: #6a22e0;
+}
